@@ -243,7 +243,7 @@ html{scroll-behavior:smooth}
           <p class="eyebrow"><b>PhD Student · University of Cape Town</b><br>Spatial Data Scientist · Place Alert Labs, Midlands State University</p>
         </div>
         <h1 class="name">Handsome Bongani <em>Nyoni</em></h1>
-        <p class="role">PhD student in Geomatics at the University of Cape Town. GIS analyst and geospatial data scientist: remote sensing, Web GIS and personal exposure science.</p>
+        <p class="role">PhD student in Geomatics at the University of Cape Town. Geospatial data scientist: I link satellite, population, road and health data to map environmental exposure and risk for public health.</p>
         <p class="lede">My PhD builds a geospatial indicator of daily personal PM<sub>2.5</sub> exposure for sub-Saharan Africa. Alongside it I build geospatial platforms end to end, from field GPS and wearable sensor data to PostGIS databases, satellite indicators and web and mobile apps, drawing on more than six years of applied work across public health, natural resource and environmental programmes in Zimbabwe and sub-Saharan Africa.</p>
         <div class="actions">
           <a class="btn primary" href="#contact">Get in touch</a>
@@ -314,6 +314,13 @@ html{scroll-behavior:smooth}
           <li><h3>Exposure modelling</h3><p>Random forest model of daily personal PM<sub>2.5</sub> exposure, tested on unseen places and days and against ground monitoring stations.</p></li>
           <li><h3>Courses and training</h3><p>Built the SPECTRA and GIPEX training courses (enrolment, assessment, certificates), and designed and facilitated the GeoAI for Climate, Environment &amp; Health course for surveying and geomatics professionals at the Zimbabwe Young Surveyors Network Pre-Conference, Bulawayo (2026). <a href="https://placealert.org/courses.html" target="_blank" rel="noopener">Courses</a></p></li>
         </ul>
+        <p class="sub">Open analyses with public data</p>
+        <ul class="more">
+          <li><h3>Coal power, air pollution and heat</h3><p>Screens 25 coal power plants in sub-Saharan Africa and builds a compound risk index for the people living around them from TROPOMI NO<sub>2</sub> and SO<sub>2</sub>, GHAP PM<sub>2.5</sub>, ERA5-Land heat, MODIS land surface temperature, WorldPop and travel time to health care. The 2023 Hwange expansion is tested with an interrupted time series and a placebo-in-space difference in differences. Python. <a href="https://github.com/Hbnyoni/hwange-coal-frontiers" target="_blank" rel="noopener">Code</a> · <a href="https://doi.org/10.5281/zenodo.23367004" target="_blank" rel="noopener">Zenodo</a> · <a href="https://doi.org/10.31223/X5CZ27" target="_blank" rel="noopener">Preprint</a></p></li>
+          <li><h3>PM<sub>2.5</sub> exposure in an unmonitored province</h3><p>Population-weighted PM<sub>2.5</sub> exposure for Midlands Province, Zimbabwe, 2017 to 2022, with every 1 km cell-day split into fire, local industrial and regional background components and the population-days above the WHO 24-hour guideline attributed to each source. Python results are checked by an independent re-implementation in R. <a href="https://github.com/Hbnyoni/midlands-pm25-exposure" target="_blank" rel="noopener">Code</a> · <a href="https://doi.org/10.5281/zenodo.23342800" target="_blank" rel="noopener">Zenodo</a></p></li>
+          <li><h3>Peri-urban growth, roads and exposure</h3><p>Thirty-five years of unplanned growth around Chitungwiza, Zimbabwe, from GHSL, Google Open Buildings Temporal, Landsat, WorldPop and the OpenStreetMap road history, linked to PM<sub>2.5</sub> exposure, ward-level attributable mortality and a 100 m risk surface. Python. <a href="https://github.com/Hbnyoni/chitungwiza-edge-exposure" target="_blank" rel="noopener">Code</a> · <a href="https://doi.org/10.5281/zenodo.23764046" target="_blank" rel="noopener">Zenodo</a></p></li>
+          <li><h3>Drought, heat and food insecurity</h3><p>An 84-district panel for Zimbabwe, 2009 to 2025, relating compound drought and heat to lean-season food insecurity with two-way fixed effects, leave-one-season-out validation, Conley spatial standard errors and season-block permutation tests. Python. <a href="https://github.com/Hbnyoni/cdh_manuscript" target="_blank" rel="noopener">Code</a></p></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -325,6 +332,18 @@ html{scroll-behavior:smooth}
         <h2>Where I have worked</h2>
         <ul class="tl">
           <li>
+            <p class="when">Dec 2026 – Jun 2027</p>
+            <div>
+              <h3>Air Pollution Indicator Consultant</h3>
+              <p class="org">HE²AT Center, Wits Planetary Health Research, Wits Health Consortium, South Africa</p>
+              <ul class="pts">
+                <li>Developing a composite air-pollution indicator for maternal and child health research, with an indicator framework and methods note.</li>
+                <li>Linking daily exposure surfaces to cohort locations, with uncertainty intervals and applicability flags, delivered as a documented dataset.</li>
+                <li>Named Co-PI and lead for air pollution proxy indicator modelling on the HE²AT Center's NIH supplement award (2026), which I helped write.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
             <p class="when">May 2024 – present</p>
             <div>
               <h3>Spatial Data Scientist</h3>
@@ -333,9 +352,22 @@ html{scroll-behavior:smooth}
                 <li>Built and maintain SPECTRA Mobile and GIPEX, live web and mobile GIS platforms delivering GPS trajectory analysis and satellite-derived indicators to research partners; released SPECTRA as open-source software with a Zenodo DOI.</li>
                 <li>Designed a PostgreSQL/PostGIS spatial database for a personal exposure workflow: an equal-area 1 km grid, geodesic buffers and daily PM<sub>2.5</sub> surfaces (487,200 cell-days), with a publishing view for web mapping.</li>
                 <li>Processed 3.7 million minute-level GPS and wearable sensor readings from 340 participants in The Gambia, Kenya and Mozambique, and automated Google Earth Engine extraction of satellite, land cover and building layers for every location.</li>
+                <li>Led the development of the project's air-pollution exposure indicator and presented the indicator development framework to IBM Research Africa (2025).</li>
                 <li>Developed and validated a random forest model of daily personal PM<sub>2.5</sub> exposure, tested on unseen places and days and against ground monitoring stations.</li>
                 <li>Administer organisational geoportals and datasets to metadata and FAIR standards; coordinate field GPS and sensor data collection, and validate and consolidate data from field staff and partners.</li>
-                <li>Document workflows and standard operating procedures; built the SPECTRA and GIPEX training courses and provide technical GIS support to partners and junior staff.</li>
+                <li>Document workflows and standard operating procedures; designed the Place Alert Labs short courses, including the SPECTRA and GIPEX online courses, and provide technical GIS support to partners.</li>
+                <li>Line-manage and supervise junior researchers, research assistants and interns; supervised Level 4 GIS students in the Department of Surveying and Geomatics (2024 and 2025) and hosted four students on placement.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">Mar 2024 – Apr 2024</p>
+            <div>
+              <h3>Principal Geospatial Officer</h3>
+              <p class="org">Department of the Surveyor-General, Zimbabwe, Harare</p>
+              <ul class="pts">
+                <li>Administered GIS use and regular updates to the national geodatabase; monitored the quality of GIS products and verified captured data, including geographical names.</li>
+                <li>Allocated duties to staff, appraised their performance and compiled weekly GIS reports for the Deputy Director, Thematic Maps and GIS.</li>
               </ul>
             </div>
           </li>
@@ -345,9 +377,10 @@ html{scroll-behavior:smooth}
               <h3>GIS &amp; Monitoring and Evaluation Officer</h3>
               <p class="org">National TB Control Programme, Ministry of Health and Child Care, Zimbabwe · USAID JSI/TIFA project (with Africa University)</p>
               <ul class="pts">
-                <li>Led KoboToolbox mobile data collection for contact tracing and field surveillance, including form design, enumerator training and data quality assurance across district health teams.</li>
-                <li>Developed open-source web dashboards for TB surveillance, presented to the Ministry of Health, USAID and ICASA 2023.</li>
-                <li>Delivered GIS training to field and district staff nationwide in mobile data capture, mapping and spatial reporting.</li>
+                <li>Initiated and led the shift from conventional contact tracing to GIS-initiated contact tracing, with mobile data collection for contact investigation and field surveillance.</li>
+                <li>Co-led the GIS intervention in the programme's 2022 Global Fund funding request: mapping of TB cases and contacts to target screening, fully recommended by the Technical Review Panel and endorsed for up to US$120,000.</li>
+                <li>As a national-level trainer, trained and supported Environmental Health Technicians and District and Provincial TB and Leprosy Coordinators in GIS, Routine Data Quality Assessment, Making Sense of TB Data and the Prevent TB application.</li>
+                <li>Developed Power BI and open-source web dashboards for TB surveillance, presented to the Ministry of Health, USAID and ICASA 2023.</li>
                 <li>Produced maps and spatial analyses of case distribution and programme coverage for national reporting, donor deliverables and routine data quality assessments (DHIS2); travelled routinely to remote districts to support data collection and verification.</li>
               </ul>
             </div>
@@ -355,12 +388,14 @@ html{scroll-behavior:smooth}
           <li>
             <p class="when">Jan 2021 – Apr 2022</p>
             <div>
-              <h3>Management Trainee, Geographic Information Systems</h3>
+              <h3>Management Trainee, Forest Planning and GIS</h3>
               <p class="org">Working Plans Department, Allied Timbers Zimbabwe, Mutare</p>
               <ul class="pts">
                 <li>Forest inventory mapping, stand delineation and GIS-based natural resource planning across commercial plantation estates.</li>
                 <li>Maintained forestry geodatabases and produced working-plan cartography for sustainable resource management and operational planning.</li>
                 <li>Applied remote sensing and geospatial fire risk modelling to plantation landscapes (published, <i>Journal of Environmental Management of Zimbabwe</i>).</li>
+                <li>Led planning and managed a team of 14 foresters; prepared working plans and the annual plan of operations and budget.</li>
+                <li>Hosted and supervised 24 students on placement across 14 estates.</li>
               </ul>
             </div>
           </li>
@@ -388,7 +423,7 @@ html{scroll-behavior:smooth}
         <ul class="refs">
           <li>
             <span class="kind">2026</span>
-            <p class="ref">Munthali L, Mushore TD, <b>Nyoni HB</b>, Makhanya SA, Van Aardenne L, et al. <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=PqT_5F8AAAAJ&amp;citation_for_view=PqT_5F8AAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener">Characterizing effects of air quality in maternal, newborn and child health (CHEAQI–MNCH) in sub-Saharan Africa: a research protocol.</a> <i>Journal of Global Health Economics and Policy</i> 6.</p>
+            <p class="ref">Munthali L, Mushore TD, <b>Nyoni HB</b>, Makhanya SA, Van Aardenne L, et al. <a href="https://doi.org/10.7189/001c.155593" target="_blank" rel="noopener">Characterizing effects of air quality in maternal, newborn and child health (CHEAQI–MNCH) in sub-Saharan Africa: a research protocol.</a> <i>Journal of Global Health Economics and Policy</i> 6.</p>
           </li>
           <li>
             <span class="kind">2026</span>
@@ -396,11 +431,11 @@ html{scroll-behavior:smooth}
           </li>
           <li>
             <span class="kind">2026 · Preprint</span>
-            <p class="ref"><b>Nyoni HB</b>, Mandeya RN, Tigere D, Chinwadzimba ZK, Sibanda R, et al. <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=PqT_5F8AAAAJ&amp;citation_for_view=PqT_5F8AAAAJ:UeHWp8X0CEIC" target="_blank" rel="noopener">Contrasting coal power trajectories in Southern Africa: compound air pollution, extreme heat exposures and the 2023 Hwange expansion.</a> <i>EarthArXiv</i>.</p>
+            <p class="ref"><b>Nyoni HB</b>, Mandeya RN, Tigere D, Chinwadzimba ZK, Sibanda R, et al. <a href="https://doi.org/10.31223/X5CZ27" target="_blank" rel="noopener">Contrasting coal power trajectories in Southern Africa: compound air pollution, extreme heat exposures and the 2023 Hwange expansion.</a> <i>EarthArXiv</i>.</p>
           </li>
           <li>
             <span class="kind">2026</span>
-            <p class="ref">Mushore TD, <b>Nyoni HB</b>, Munthali L, Makhanya SA, Chikoko L, et al. <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=PqT_5F8AAAAJ&amp;citation_for_view=PqT_5F8AAAAJ:2osOgNQ5qMEC" target="_blank" rel="noopener">Daily outdoor PM<sub>2.5</sub> exposure characterization and road edge effect during a 2022–2023 monitoring campaign in Gambia, Kenya and Mozambique.</a> <i>Atmospheric Environment: X</i>, 100463.</p>
+            <p class="ref">Mushore TD, <b>Nyoni HB</b>, Munthali L, Makhanya SA, Chikoko L, et al. <a href="https://doi.org/10.1016/j.aeaoa.2026.100463" target="_blank" rel="noopener">Daily outdoor PM<sub>2.5</sub> exposure characterization and road edge effect during a 2022–2023 monitoring campaign in Gambia, Kenya and Mozambique.</a> <i>Atmospheric Environment: X</i>, 100463.</p>
           </li>
           <li>
             <span class="kind">2026</span>
@@ -448,14 +483,25 @@ html{scroll-behavior:smooth}
           <li><p class="when">Sep 2026</p><div><p><b>Can roads predict personal PM<sub>2.5</sub> exposure in sub-Saharan Africa? Evidence from The Gambia, Kenya and Mozambique</b></p><p class="org">Poster · MSU Research, Innovation and Industrialisation Week, Gweru</p></div></li>
           <li><p class="when">Aug 2026</p><div><p><b>Uncovering geospatial proxies for mapping outdoor personal PM<sub>2.5</sub> exposure in sub-Saharan Africa</b></p><p class="org">Seminar · UCT Geomatics Brown Bag, Cape Town</p></div></li>
           <li><p class="when">Jun 2026</p><div><p><b>GeoAI for Climate, Environment and Health</b></p><p class="org">Invited workshop · Survey Institute of Zimbabwe Young Surveyors Pre-Conference, Bulawayo</p></div></li>
+          <li><p class="when">2026</p><div><p><b>DS-I Africa Consortium Meeting</b></p><p class="org">Oral presentation · early-career travel award</p></div></li>
           <li><p class="when">2026</p><div><p><b>A hybrid machine-learning pipeline for a PM<sub>2.5</sub> personal exposure indicator across sub-Saharan Africa</b></p><p class="org">Poster · Geodesy for a Resilient Africa Summer School, AIMS, Cameroon</p></div></li>
-          <li><p class="when">2026</p><div><p><b>Africa Clean Air Forum 2026</b></p><p class="org">Poster accepted · Pretoria</p></div></li>
-          <li><p class="when">2024</p><div><p><b>Validation of pollution proxy indicators using personal exposure data</b></p><p class="org">Presentation · 1st Climate and Health in Africa Conference, Harare</p></div></li>
-          <li><p class="when">2023</p><div><p><b>Interactive TB web dashboards for the National TB Control Programme, Ministry of Health and Child Care, Zimbabwe</b></p><p class="org">Presentation · ICASA 2023</p></div></li>
+          <li><p class="when">2025</p><div><p><b>Africa Clean Air Forum 2025</b></p><p class="org">Presentation</p></div></li>
+          <li><p class="when">2025</p><div><p><b>Validation of pollution proxy indicators using personal exposure air quality data from 3 sub-Saharan African countries</b></p><p class="org">Posters · RCOG World Congress 2025</p></div></li>
+          <li><p class="when">2025</p><div><p><b>Comparing variable selection methods for optimized air pollution modelling in limited resource settings</b></p><p class="org">Poster · DS-I Africa Consortium Meeting 2025</p></div></li>
+          <li><p class="when">Jun 2025</p><div><p><b>Pollution indicator development framework</b></p><p class="org">Presentation · stakeholder engagement workshop, IBM Research South Africa</p></div></li>
+          <li><p class="when">2025</p><div><p><b>MSU Research, Innovation and Industrialisation Week 2025</b></p><p class="org">Presentation · Gweru</p></div></li>
+          <li><p class="when">Nov 2024</p><div><p><b>Validation of pollution proxy indicators using personal exposure air quality data from 2 sub-Saharan African countries</b></p><p class="org">Poster · DS-I Africa Consortium Meeting 2024</p></div></li>
+          <li><p class="when">2024</p><div><p><b>Validation of pollution proxy indicators using personal exposure air quality data from 2 sub-Saharan African countries</b></p><p class="org">Oral presentation · 1st Climate and Health in Africa Conference, Harare</p></div></li>
+          <li><p class="when">Aug 2024</p><div><p><b>eLwazi Data Jamboree on FAIR Data Principles</b></p><p class="org">Presentation · Cape Town</p></div></li>
+          <li><p class="when">2023</p><div><p><b>Development of interactive web dashboards for tuberculosis control using open sources</b></p><p class="org">Presentation · ICASA 2023</p></div></li>
+          <li><p class="when">2022</p><div><p><b>3rd Environmental Research Symposium, Environmental Management Agency</b></p><p class="org">Research paper presentation</p></div></li>
         </ul>
         <p class="sub">Fellowships, grants and scholarships</p>
         <ul class="edu dated">
           <li><p class="when">Nov 2026</p><div><p><b>Future Leaders Fellowship 2026</b></p><p class="org">Africa Clean Air Network and Health Effects Institute · one of four fellows selected from more than 350 applications</p><p class="org">Six-month fellowship, USD 1,800 and travel support to the Africa Clean Air Forum 2027 · Project: mapping and assessment of air quality monitoring across Africa · Mentors: Dr Deo Okure (AirQo, Uganda) and Dr Allison Hughes (Afri-SET, Ghana)</p></div></li>
+          <li><p class="when">2026</p><div><p><b>NIH supplement award, HE²AT Center (U54TW012083)</b></p><p class="org">Named Co-PI and lead for air pollution proxy indicator modelling; contributed to writing the successful application</p></div></li>
+          <li><p class="when">2026</p><div><p><b>Nominee, Best Staff Innovator (STEAM) and Faculty Innovation Award</b></p><p class="org">With Place Alert Labs · MSU Research, Innovation and Industrialisation Week</p></div></li>
+          <li><p class="when">2026</p><div><p><b>Early-career travel award</b></p><p class="org">DS-I Africa Consortium Meeting (oral presentation)</p></div></li>
           <li><p class="when">2026</p><div><p><b>Travel grant</b></p><p class="org">Geodesy for a Resilient Africa Summer School, AIMS, Cameroon</p></div></li>
           <li><p class="when">2026</p><div><p><b>Travel grant</b></p><p class="org">eLwazi Data Jamboree on FAIR Data Principles, Cape Town</p></div></li>
           <li><p class="when">2025</p><div><p><b>Travel grant</b></p><p class="org">eLwazi Containerisation &amp; Workflows Hackathon, Cape Town</p></div></li>
@@ -463,6 +509,7 @@ html{scroll-behavior:smooth}
           <li><p class="when">2024</p><div><p><b>Travel grant</b></p><p class="org">eLwazi Data Jamboree on FAIR Data Principles, Cape Town</p></div></li>
           <li><p class="when">2024</p><div><p><b>Early-career researcher travel grant</b></p><p class="org">Climate and Health in Africa Conference, Harare</p></div></li>
           <li><p class="when">2024</p><div><p><b>Scholarship</b></p><p class="org">1st Climate and Health in Africa Conference</p></div></li>
+          <li><p class="when">2022</p><div><p><b>Global Fund TB grant, additional funding (co-lead, GIS component)</b></p><p class="org">Ministry of Health and Child Care, Zimbabwe · GIS mapping of active TB cases and TB contacts, co-led with N. Karumazondo · fully recommended by the Technical Review Panel and endorsed for up to US$120,000</p></div></li>
         </ul>
       </div>
     </div>
@@ -480,6 +527,7 @@ html{scroll-behavior:smooth}
           <li><h3>Midlands State University</h3><p>Institutional support for Place Alert Labs research.</p></li>
           <li><h3>Future Leaders Fellowship</h3><p>Africa Clean Air Network and Health Effects Institute, supported by the KRN Mosaic Charitable Foundation.</p></li>
           <li><h3>Travel grants and scholarships</h3><p>eLwazi, KADI, AIMS and the Climate and Health in Africa Conference.</p></li>
+          <li><h3>Programme funders</h3><p>The Global Fund to Fight AIDS, Tuberculosis and Malaria: Zimbabwe TB grant (GIS intervention co-led, 2022). U.S. Agency for International Development: JSI/TIFA project with Africa University, National TB Control Programme (2022 to 2024).</p></li>
         </ul>
         <p class="sub">Research networks and institutions</p>
         <dl class="skills">
@@ -511,11 +559,11 @@ html{scroll-behavior:smooth}
           <div><dt>GIS and mapping</dt><dd>ArcGIS Pro, ArcGIS Enterprise, ArcGIS Online, QGIS, GeoDa, ILWIS; cartographic layout, map production, coordinate systems and equal-area projections</dd></div>
           <div><dt>Spatial databases</dt><dd>PostgreSQL/PostGIS (vector and raster), geodatabase administration, SQL, metadata standards, FAIR data principles, QA/QC, SOP documentation</dd></div>
           <div><dt>Remote sensing</dt><dd>Google Earth Engine (Python API), Sentinel-1/2, Landsat, MODIS, atmospheric and weather reanalysis grids; land cover, habitat assessment and change detection</dd></div>
-          <div><dt>Spatial analysis and modelling</dt><dd>Geodesic buffers, hot-spot analysis, spatial autocorrelation, variograms, random forest exposure modelling, grouped spatial and temporal cross-validation</dd></div>
+          <div><dt>Spatial analysis and modelling</dt><dd>Geodesic buffers, hot-spot analysis, spatial autocorrelation, variograms, random forest exposure modelling, grouped spatial and temporal cross-validation, population-weighted exposure, source attribution, fixed-effects panel models, interrupted time series, difference in differences, permutation inference</dd></div>
           <div><dt>Web and mobile GIS</dt><dd>Progressive web apps, R Shiny, Python Dash, DHIS2, Power BI, Tableau, geospatial storytelling, Linux server deployment</dd></div>
           <div><dt>Field data collection</dt><dd>KoboToolbox, ODK, GPS survey, wearable sensors, mobile form design, field team coordination, validation and verification workflows</dd></div>
-          <div><dt>Programming</dt><dd>Python (NumPy, pandas, GeoPandas, Dash), R (Shiny, tidyverse), SQL, Git and GitHub, Linux</dd></div>
-          <div><dt>Also</dt><dd>Monitoring and evaluation, training delivery, stakeholder reporting; English and Shona</dd></div>
+          <div><dt>Programming</dt><dd>Python (pandas, NumPy, SciPy, GeoPandas, rasterio, shapely, statsmodels, scikit-learn, Dash), R (tidyverse, sf, terra, Shiny, testthat), SQL (PostgreSQL/PostGIS, DuckDB), Git and GitHub, Linux, Docker</dd></div>
+          <div><dt>Also</dt><dd>Monitoring and evaluation, line management and staff appraisal, training delivery, stakeholder reporting; English and Shona</dd></div>
         </dl>
       </div>
     </div>
@@ -527,7 +575,7 @@ html{scroll-behavior:smooth}
       <div class="body">
         <h2>Education and training</h2>
         <ul class="edu">
-          <li><p class="when">2025–28</p><p><b>PhD in Geomatics</b> (in progress) · <span>University of Cape Town</span><br><span>Thesis: a geospatial indicator of daily personal PM<sub>2.5</sub> exposure for sub-Saharan Africa</span></p></li>
+          <li><p class="when">2025–27</p><p><b>PhD in Geomatics</b> (in progress) · <span>University of Cape Town</span><br><span>Thesis: a geospatial indicator of daily personal PM<sub>2.5</sub> exposure for sub-Saharan Africa. Proposal defended 2025; submission planned for April 2027</span></p></li>
           <li><p class="when">2023</p><p><b>MSc Geomatics Engineering</b> · <span>University of Zimbabwe</span></p></li>
           <li><p class="when">2023</p><p><b>Postgraduate Diploma, Project Planning, Monitoring &amp; Evaluation</b> · <span>Great Zimbabwe University</span></p></li>
           <li><p class="when">2020</p><p><b>BSc Honours, Geographical Biogeosciences</b> · <span>University of Zimbabwe</span></p></li>
@@ -535,9 +583,11 @@ html{scroll-behavior:smooth}
         </ul>
         <p class="sub">Further training</p>
         <ul class="honours">
+          <li>Environmental Epidemiology Short Course, CeSHHAR Zimbabwe and Midlands State University (2026)</li>
           <li>Geodesy for a Resilient Africa Summer School, AIMS, Cameroon (2026)</li>
           <li>Open Geospatial Data, Low-cost Tools &amp; Participatory Approaches for Urban Climate Services in Africa, Ardhi University, Tanzania (2025)</li>
           <li>eLwazi Containerisation &amp; Workflows Hackathon and FAIR Data Principles training, Cape Town (2024, 2025, 2026)</li>
+          <li>Mentee, International Federation of Surveyors (FIG) Mentorship Programme for Africa (2023)</li>
         </ul>
       </div>
     </div>
